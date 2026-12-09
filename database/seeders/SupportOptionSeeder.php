@@ -61,6 +61,8 @@ class SupportOptionSeeder extends Seeder
                 'group' => SupportOption::GROUP_INDIVIDUALS,
                 'track_id' => 'give-monthly',
                 'title' => 'Give Monthly',
+                // Hidden: the monthly Paystack link returns "Page Not Found". Set to 'active' once TSF supplies a working link.
+                'status' => 'inactive',
                 'image' => 'support-options/give-monthly.jpg',
                 'body' => 'Support the foundation\'s day-to-day operations.',
                 'button_label' => 'Give Monthly',
