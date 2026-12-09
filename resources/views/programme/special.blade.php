@@ -337,6 +337,22 @@
                 </div>
             </div>
 
+            <!-- CGPA -->
+            <div class="w-full flex flex-col gap-2">
+                <label for="cgpa" class="text-white font-semibold">
+                    What is your current Cumulative Grade Point Average (CGPA)?
+                </label>
+                <p class="text-white text-sm">
+                    Please enter your CGPA as indicated on your most recent academic transcript
+                    (e.g., 4.25/5.00 or 3.60/4.00).
+                </p>
+                <input id="cgpa" class="w-full rounded-full ps-6 pr-6 placeholder:text-xs py-3.5" name="cgpa" type="text"
+                    maxlength="30" placeholder="e.g. 4.25/5.00" value="{{ old("cgpa") }}" required />
+                @error("cgpa")
+                    <small class="text-red-200">{{ $message }}</small>
+                @enderror
+            </div>
+
             <!-- IMAGE UPLOAD -->
             <div class="w-full flex flex-col gap-2">
 

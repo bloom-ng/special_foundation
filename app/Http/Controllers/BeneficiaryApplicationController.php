@@ -58,6 +58,7 @@ class BeneficiaryApplicationController extends Controller
             'disability_status' => 'nullable|in:Yes,No',
             'disability_details' => 'nullable|string',
             'school_fees_cost' => 'nullable|numeric|min:0',
+            'cgpa' => 'nullable|string|max:30',
             'beneficiary_image' => 'nullable|image|mimes:jpg,jpeg,png|max:2048',
         ]);
 
@@ -80,6 +81,7 @@ class BeneficiaryApplicationController extends Controller
         $application->disability_status = $request->disability_status;
         $application->disability_details = $request->disability_details;
         $application->school_fees_cost = $request->school_fees_cost;
+        $application->cgpa = $request->cgpa;
 
         if ($request->hasFile('beneficiary_image')) {
             if ($cloudinary->isConfigured()) {

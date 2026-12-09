@@ -159,13 +159,6 @@
             <div class="flex flex-col lg:flex-row gap-4">
                 <input class="w-full rounded-full ps-6 py-3.5 placeholder:text-xs"
                     name="location" type="text" placeholder="Preferred location (optional)">
-
-                <select class="w-full rounded-full ps-6 py-3.5 text-gray-500" name="duration">
-                    <option value="">Duration of Sponsorship</option>
-                    <option>One year</option>
-                    <option>Multi-year</option>
-                    <option>Ongoing</option>
-                </select>
             </div>
 
 

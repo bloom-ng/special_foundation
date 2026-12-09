@@ -47,7 +47,8 @@
                     </div>
 
                     <div class="bg-[#F5FAFD] border border-[#25A8D6] p-6 rounded-xl flex items-center justify-center">
-                        <a href="https://paystack.shop/pay/ejyy1q12rf"
+                        {{-- ejyy1q12rf returns "Page Not Found" on Paystack; using the working NGN page until TSF supplies a replacement. --}}
+                        <a href="https://paystack.shop/pay/h34dhapt3d" target="_blank" rel="noopener noreferrer"
                             class="text-white bg-[#25A8D6] px-6 py-3 rounded-full montserrat-medium text-sm">
                             Support a Child’s Education
                         </a>
@@ -80,14 +81,14 @@
 
                     <div class="flex flex-col gap-2">
                         <a class="text-white font-light py-[15px] px-[30px] rounded-full bg-[#25A8D6] montserrat-thin text-sm md:text-lg text-center"
-                            href="https://paystack.shop/pay/p3ha2q123l" target="_blank">
+                            href="https://donate.stripe.com/dRm9AS3PEeij6Zediv6sw07" target="_blank" rel="noopener noreferrer">
                             DONATE ONLINE (USD)
                         </a>
-                        <p class="montserrat-thin text-sm text-[#26225F] text-center">
+                        <p class="montserrat-medium text-base leading-snug text-[#26225F] text-center">
                             Giving from the US?
                             @if (config('support.globalgiving_url'))
                                 <a href="{{ config('support.globalgiving_url') }}" target="_blank" rel="noopener noreferrer"
-                                    class="text-[#25A8D6] underline">Donate through GlobalGiving.</a>
+                                    class="font-semibold text-[#176F94] underline underline-offset-2 hover:text-[#26225F]">Donate through GlobalGiving.</a>
                             @else
                                 Donate through GlobalGiving.
                             @endif

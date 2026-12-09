@@ -30,6 +30,7 @@ class BeneficiaryApplication extends Model
         'disability_status',
         'disability_details',
         'school_fees_cost',
+        'cgpa',
 
     ];
 
@@ -99,6 +100,7 @@ class BeneficiaryApplication extends Model
             'disability_status' => $this->disability_status,
             'disability_details' => $this->disability_details,
             'school_fees_cost' => $this->school_fees_cost,
+            'cgpa' => $this->cgpa,
             'beneficiary_image' => $this->beneficiaryImageUrl(),
             'created_at' => $this->created_at,
             'updated_at' => $this->updated_at,

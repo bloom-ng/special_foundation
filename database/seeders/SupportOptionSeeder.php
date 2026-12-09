@@ -20,7 +20,8 @@ class SupportOptionSeeder extends Seeder
         // Payment links taken from the live /donate page, which TSF confirmed
         // is the authoritative source, rather than the links in the brief.
         $ngn = 'https://paystack.shop/pay/h34dhapt3d';
-        $usd = 'https://paystack.shop/pay/p3ha2q123l';
+        // USD gifts go through Stripe, replacing the former Paystack USD link.
+        $usd = 'https://donate.stripe.com/eVq3cubi66PR83ifqD6sw08';
         // /donate has no monthly giving link, so this is still the brief's.
         $monthly = 'https://paystack.shop/pay/hazv56gztq';
 
